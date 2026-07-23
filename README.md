@@ -10,3 +10,6 @@ I look forward working with you all :)
 
 update: Got my license, rn I'm studying at MIT WPU xD
 
+[![My Top Languages](https://vercel.app)](https://github.com)
+
+
