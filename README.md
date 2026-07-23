@@ -10,6 +10,6 @@ I look forward working with you all :)
 
 update: Got my license, rn I'm studying at MIT WPU xD
 
-[![My GitHub stats](https://github-stats-extended.vercel.app/api?username=Erickael)](https://github.com/stats-organization/github-stats-extended)
+[![My GitHub stats](https://github-stats-extended.vercel.app/api/top-langs?username=Erickael)](https://github.com/stats-organization/github-stats-extended)
 
 
