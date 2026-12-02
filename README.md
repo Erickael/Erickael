@@ -1,6 +1,6 @@
-<h1 align="center"><img src='hello.gif'/></h1>
+<p align="center"><img src='hello.gif' width="450"/></h1>
 
-<h3 align="center"><b>Still can't center a div, but willing to write a compiler by myself :D</b></h3>
+<h3 align="center"><a>Still can't center a div, but willing to write a compiler by myself :D</a></h3>
 
 <p align="center"><img src="./me.gif" width="300"/></p>
 
@@ -31,13 +31,11 @@
 
 ## Things I've built
 
-- <img src="./shield.svg"> **[Sentinel](https://github.com/Erickael/Sentinel)**: ML-based detection of suspicious process behavior using Windows ETW telemetry (Python, Rust)
-- <img src="./study.svg"> **[Student Event Management & Alumni Portal](https://github.com/Erickael/student_event_mgmt)**: full-stack platform with event registration, automated waitlists, and alumni verification (React, Node.js, MySQL)
-- <img src="./stone.svg"> **Malina**: a schema compiler with a custom language (`.mln`) that generates DB schemas, entities, DTOs, and frontend types from one definition
+- <img src="./shield.svg" height="25" align="absmiddle"> **[Sentinel](https://github.com/Erickael/Sentinel)**: ML-based detection of suspicious process behavior using Windows ETW telemetry (Python, Rust)
+- <img src="./study.svg" height="25" align="absmiddle"> **[Student Event Management & Alumni Portal](https://github.com/Erickael/student_event_mgmt)**: full-stack platform with event registration, automated waitlists, and alumni verification (React, Node.js, MySQL)
+- <img src="./stone.svg" height="25" align="absmiddle"> **Malina**: a schema compiler with a custom language (`.mln`) that generates DB schemas, entities, DTOs, and frontend types from one definition
 
 ## Reach me
 
-<p align="center">
-  <a href="mailto:rheritiana06@gmail.com">📧 Email</a> ·
-  <a href="https://linkedin.com/in/khadakael">💼 LinkedIn</a>
-</p>
+<p>Email : <a href="mailto:rheritiana06@gmail.com">rheritiana06@gmail.com</a></p>
+<p>LinkedIn : <a href="https://linkedin.com/in/khadakael">Erickael Raphaella</a></p>
